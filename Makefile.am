@@ -107,6 +107,7 @@ rdkmediaplayer_SOURCES += \
 	common/closedcaptions.cpp \
 	ave-stubs/StubsForAVEPlayer.cpp
 rdkmediaplayer_LDFLAGS += \
+    -lAVEPlayer \
     -lrdkCCReader \
     -lrdkCCManager \
     -lrdkCCGfx \
